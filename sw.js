@@ -1,4 +1,4 @@
-const CACHE_NAME = 'campbg-pro-v2.1';
+const CACHE_NAME = 'campbg-pro-v3.0';
 const CORE_ASSETS = [
   './',
   './index.html',

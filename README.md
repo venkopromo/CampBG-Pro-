@@ -27,7 +27,7 @@
 
 ## 🚀 Качване в GitHub Pages (без грешки — дори от телефон!)
 
-1. Разархивирай **`CampBG-Pro-GitHub-v2.zip`** (вътре има само 9 плоски файла, **без подпапки**).
+1. Разархивирай **`CampBG-Pro-GitHub-v3.zip`** (вътре има само 9 плоски файла, **без подпапки**).
 2. В GitHub отвори хранилището си → **Add file → Upload files** → избери всичките 9 файла наведнъж → **Commit changes**.
 3. Отиди в **Settings → Pages → Branch: `main` / `/ (root)` → Save**.
 4. *(По желание)* В **Settings → General → Social preview** качи **`github-social-preview.png`**.
