@@ -1,0 +1,31 @@
+{
+  "name": "CampBG Pro — Палатки и Кемпери в България",
+  "short_name": "CampBG Pro",
+  "description": "235 реални места за палатки и кемпери в България със снимки, интерактивна карта, цени в евро (€) и офлайн режим.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#071014",
+  "theme_color": "#0d2a38",
+  "lang": "bg",
+  "categories": [
+    "travel",
+    "navigation",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
